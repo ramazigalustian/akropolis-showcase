@@ -68,16 +68,18 @@ and a structured culinary experience.
 
 ## 05 / Culinary Architecture
 
-```mermaid
-flowchart TD
-    A[Aegean Air] --> B[Digital Menu]
-    B --> C[Food Selection]
-    B --> D[Beverage Selection]
-    B --> E[Wine Selection]
-    C --> F[112 Dishes]
-    D --> G[71 Drinks]
-    E --> H[30 Wines]
-```
+<div align="center">
+
+<img src="./akropolis-architecture.svg" alt="AKROPOLIS Aegean Air — Culinary Architecture" width="100%">
+
+</div>
+
+| Collection | Entries |
+| :--- | ---: |
+| Food | 112 |
+| Beverages | 71 |
+| Wine | 30 |
+| **Total** | **213** |
 
 ## 06 / Design Language
 
